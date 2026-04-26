@@ -16,7 +16,7 @@
     --danger: #ff4466;
     --gold: #ffd700;
     --text: #e0f7ff;
-    --muted: #557799;
+    --muted: #426c95;
     --card: #001830;
     --border: #003366;
   }
@@ -87,13 +87,13 @@
     z-index: 100;
     font-family: 'Share Tech Mono', monospace;
   }
-  .topbar-logo { font-family: 'Orbitron', monospace; color: var(--accent); font-size: 16px; letter-spacing: 2px; }
-  .topbar-stats { display: flex; gap: 24px; font-size: 14px; }
-  .stat-val { color: var(--accent); font-weight: 600; font-size: 16px; }
+  .topbar-logo { font-family: 'Orbitron', monospace; color: var(--accent); font-size: 27px; letter-spacing: 2px; }
+  .topbar-stats { display: flex; gap: 24px; font-size: 25px; }
+  .stat-val { color: var(--accent); font-weight: 600; font-size: 23px; }
   .theme-btn {
     background: none; border: 1px solid var(--border);
     color: var(--muted); padding: 5px 14px; border-radius: 20px;
-    cursor: pointer; font-size: 12px; font-family: 'Share Tech Mono', monospace;
+    cursor: pointer; font-size: 20px; font-family: 'Share Tech Mono', monospace;
     transition: 0.2s;
   }
   .theme-btn:hover { border-color: var(--accent); color: var(--accent); }
@@ -115,12 +115,12 @@
     95% { text-shadow: 4px 0 var(--danger), -4px 0 var(--accent2); transform: skew(1.5deg); }
     97% { text-shadow: 0 0 40px var(--accent); transform: none; }
   }
-  .subtitle { font-family: 'Share Tech Mono', monospace; font-size: 18px; color: var(--muted); margin-bottom: 8px; letter-spacing: 3px; }
-  .tagline { font-size: 14px; color: var(--muted); margin-bottom: 52px; opacity: 0.6; }
+  .subtitle { font-family: 'Share Tech Mono', monospace; font-size: 28px; color: var(--muted); margin-bottom: 8px; letter-spacing: 3px; }
+  .tagline { font-size: 22px; color: var(--muted); margin-bottom: 52px; opacity: 0.6; }
 
   .start-btn {
     font-family: 'Orbitron', monospace;
-    font-size: 16px; letter-spacing: 3px;
+    font-size: 18px; letter-spacing: 3px;
     padding: 16px 52px;
     background: transparent;
     border: 2px solid var(--accent);
@@ -142,7 +142,7 @@
 
   .loading-text {
     font-family: 'Share Tech Mono', monospace;
-    font-size: 20px; color: var(--accent);
+    font-size: 25px; color: var(--accent);
     margin-top: 36px; min-height: 32px; letter-spacing: 2px;
   }
   .cursor-blink {
@@ -156,12 +156,12 @@
   #welcomeScreen { text-align: center; padding: 20px; }
   .welcome-title {
     font-family: 'Orbitron', monospace;
-    font-size: clamp(26px, 4vw, 50px);
+    font-size: clamp(26px, 4vw, 60px);
     color: var(--accent); margin-bottom: 20px;
     animation: fadeDown 0.7s ease;
   }
   .welcome-desc {
-    font-size: 17px; color: var(--muted);
+    font-size: 20px; color: var(--muted);
     max-width: 540px; line-height: 1.75;
     margin: 0 auto 40px;
     animation: fadeDown 0.7s ease 0.15s both;
@@ -173,7 +173,7 @@
   }
   .chip {
     padding: 7px 16px; border: 1px solid var(--border);
-    border-radius: 20px; font-size: 13px; color: var(--muted);
+    border-radius: 20px; font-size: 16px; color: var(--muted);
     font-family: 'Share Tech Mono', monospace;
   }
   .chip.hi { border-color: var(--accent); color: var(--accent); }
@@ -183,7 +183,7 @@
   }
   .cta-btn {
     font-family: 'Orbitron', monospace;
-    font-size: 15px; letter-spacing: 2px;
+    font-size: 20px; letter-spacing: 2px;
     padding: 14px 46px;
     background: var(--accent);
     border: none; color: var(--bg);
@@ -196,34 +196,35 @@
   /* SCREEN 3 DASHBOARD */
   #dashScreen { padding: 90px 24px 48px; align-items: stretch; max-width: 940px; margin: 0 auto; width: 100%; }
   .dash-header { text-align: center; margin-bottom: 36px; }
-  .dash-title { font-family: 'Orbitron', monospace; font-size: 26px; color: var(--accent); letter-spacing: 3px; }
-  .dash-sub { color: var(--muted); font-size: 13px; margin-top: 8px; font-family: 'Share Tech Mono', monospace; }
+  .dash-title { font-family: 'Orbitron', monospace; font-size: 30px; color: var(--accent); letter-spacing: 3px; }
+  .dash-sub { color: var(--muted); font-size: 17px; margin-top: 8px; font-family: 'Share Tech Mono', monospace; }
   .topics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; width: 100%; }
 
   .topic-card {
     background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px; padding: 24px;
+    border: 2px solid var(--border);
+    border-radius: 12px; padding: 25px;
     cursor: default; transition: 0.3s;
     position: relative; overflow: hidden;
+  
   }
   .topic-card::before {
     content: ''; position: absolute;
-    top: 0; left: 0; right: 0; height: 3px;
+    top: 0; left: 0; right: 0; height: 4px;
     background: var(--accent);
     transform: scaleX(0); transform-origin: left; transition: 0.3s;
   }
   .topic-card:hover { border-color: var(--accent); transform: translateY(-4px); box-shadow: 0 10px 32px var(--accent)22; }
   .topic-card:hover::before { transform: scaleX(1); }
-  .topic-icon { font-size: 30px; margin-bottom: 10px; }
-  .topic-name { font-family: 'Orbitron', monospace; font-size: 15px; color: var(--accent); margin-bottom: 6px; }
-  .topic-desc { font-size: 13px; color: var(--muted); margin-bottom: 18px; line-height: 1.55; }
-  .level-btns { display: flex; gap: 8px; }
+  .topic-icon { font-size: 33px; margin-bottom: 10px; }
+  .topic-name { font-family: 'Orbitron', monospace; font-size: 20px; color: var(--accent); margin-bottom: 6px; }
+  .topic-desc { font-size: 17px; color: var(--muted); margin-bottom: 18px; line-height: 1.55; }
+  .level-btns { display: flex; gap: 10px; }
   .lvl-btn {
     flex: 1; padding: 8px 4px; border: 1px solid var(--border);
     background: none; color: var(--muted);
     border-radius: 6px; cursor: pointer;
-    font-size: 11px; font-family: 'Share Tech Mono', monospace;
+    font-size: 15px; font-family: 'Share Tech Mono', monospace;
     transition: 0.2s;
   }
   .lvl-btn.easy:hover { border-color: #00ffcc; color: #00ffcc; background: #00ffcc11; }
@@ -233,18 +234,18 @@
   /* SCREEN 4 QUESTION */
   #questionScreen { padding: 90px 24px 40px; max-width: 820px; margin: 0 auto; width: 100%; }
   .q-header { display: flex; justify-content: space-between; margin-bottom: 20px; }
-  .q-breadcrumb { font-family: 'Share Tech Mono', monospace; font-size: 13px; color: var(--muted); }
+  .q-breadcrumb { font-family: 'Share Tech Mono', monospace; font-size: 16px; color: var(--muted); }
   .q-breadcrumb span { color: var(--accent); }
   .progress-bar-wrap { height: 4px; background: var(--border); border-radius: 2px; margin-bottom: 28px; }
   .progress-bar-fill { height: 100%; background: var(--accent); border-radius: 2px; transition: width 0.5s; }
 
-  .q-number { font-family: 'Share Tech Mono', monospace; font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+  .q-number { font-family: 'Share Tech Mono', monospace; font-size: 16px; color: var(--muted); margin-bottom: 12px; }
   .q-code-box {
     background: #000810;
     border: 1px solid var(--border); border-left: 3px solid var(--accent);
     border-radius: 10px; padding: 24px;
     font-family: 'Share Tech Mono', monospace;
-    font-size: 16px; line-height: 2.1; color: #cce8ff;
+    font-size: 18px; line-height: 2.1; color: #cce8ff;
     white-space: pre-wrap; margin-bottom: 24px;
   }
 
@@ -252,11 +253,11 @@
     padding: 14px 18px;
     background: var(--accent2)11;
     border: 1px solid var(--accent2)55;
-    border-radius: 8px; font-size: 14px;
+    border-radius: 8px; font-size: 18px;
     color: var(--accent2); margin-bottom: 16px;
     display: none; animation: slideIn 0.3s ease; line-height: 1.65;
   }
-  .hint-label { font-family: 'Orbitron', monospace; font-size: 10px; letter-spacing: 2px; opacity: 0.7; margin-bottom: 6px; }
+  .hint-label { font-family: 'Orbitron', monospace; font-size: 20px; letter-spacing: 3px; opacity: 0.7; margin-bottom: 6px; }
 
   .feedback-box {
     padding: 14px 20px; border-radius: 8px;
@@ -277,7 +278,7 @@
     padding: 14px 18px;
     background: var(--bg2); border: 2px solid var(--border);
     border-radius: 8px; color: var(--text);
-    font-family: 'Share Tech Mono', monospace; font-size: 16px;
+    font-family: 'Share Tech Mono', monospace; font-size: 20px;
     outline: none; transition: 0.3s;
   }
   .answer-input:focus { border-color: var(--accent); box-shadow: 0 0 14px var(--accent)33; }
@@ -285,7 +286,7 @@
   .submit-btn {
     padding: 14px 30px; background: var(--accent);
     border: none; color: var(--bg); border-radius: 8px;
-    font-family: 'Orbitron', monospace; font-size: 13px; font-weight: 700;
+    font-family: 'Orbitron', monospace; font-size: 17px; font-weight: 700;
     cursor: pointer; transition: 0.3s; letter-spacing: 1px;
   }
   .submit-btn:hover { transform: scale(1.05); box-shadow: 0 0 20px var(--accent)77; }
@@ -294,29 +295,29 @@
     padding: 14px 18px; background: none;
     border: 1px solid var(--accent2); color: var(--accent2);
     border-radius: 8px; font-family: 'Share Tech Mono', monospace;
-    font-size: 13px; cursor: pointer; transition: 0.2s;
+    font-size: 16px; cursor: pointer; transition: 0.2s;
   }
   .hint-btn:hover { background: var(--accent2)22; }
   .hint-btn:disabled { opacity: 0.4; cursor: default; }
 
   .back-btn {
     margin-top: 12px; background: none;
-    border: 1px solid var(--border); color: var(--muted);
+    border: 2px solid var(--border); color: var(--muted);
     padding: 10px 24px; border-radius: 8px; cursor: pointer;
-    font-family: 'Share Tech Mono', monospace; font-size: 13px; transition: 0.2s;
+    font-family: 'Share Tech Mono', monospace; font-size: 16px; transition: 0.2s;
   }
   .back-btn:hover { border-color: var(--text); color: var(--text); }
 
   /* SCREEN 5 RESULT */
   #resultScreen { padding: 90px 24px 48px; max-width: 700px; margin: 0 auto; width: 100%; text-align: center; }
-  .result-title { font-family: 'Orbitron', monospace; font-size: 30px; color: var(--accent); margin-bottom: 8px; letter-spacing: 2px; }
+  .result-title { font-family: 'Orbitron', monospace; font-size: 33px; color: var(--accent); margin-bottom: 8px; letter-spacing: 2px; }
   .result-sub { color: var(--muted); font-size: 13px; margin-bottom: 28px; font-family: 'Share Tech Mono', monospace; }
   .result-stats { display: flex; gap: 18px; justify-content: center; margin-bottom: 28px; flex-wrap: wrap; }
   .stat-card {
     background: var(--card); border: 1px solid var(--border);
     border-radius: 10px; padding: 18px 32px;
   }
-  .stat-card .val { font-family: 'Orbitron', monospace; font-size: 34px; margin-bottom: 4px; }
+  .stat-card .val { font-family: 'Orbitron', monospace; font-size: 35px; margin-bottom: 4px; }
   .stat-card .lbl { font-size: 11px; color: var(--muted); font-family: 'Share Tech Mono', monospace; letter-spacing: 1px; }
   .stat-card.c .val { color: #00ffcc; }
   .stat-card.w .val { color: #ff4466; }
@@ -324,7 +325,7 @@
 
   .result-graph { width: 100%; max-width: 580px; border: 1px solid var(--border); border-radius: 10px; margin: 0 auto 28px; display: block; }
   .result-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-  .result-actions button { padding: 12px 28px; border-radius: 8px; font-family: 'Share Tech Mono', monospace; font-size: 14px; cursor: pointer; transition: 0.2s; }
+  .result-actions button { padding: 12px 28px; border-radius: 8px; font-family: 'Share Tech Mono', monospace; font-size: 16px; cursor: pointer; transition: 0.2s; }
   .btn-primary { background: var(--accent); border: none; color: var(--bg); font-weight: 700; }
   .btn-primary:hover { box-shadow: 0 0 20px var(--accent)77; transform: scale(1.04); }
   .btn-secondary { background: none; border: 1px solid var(--border); color: var(--muted); }
@@ -335,7 +336,7 @@
     position: fixed; top: 78px; right: 24px;
     background: var(--accent); color: var(--bg);
     padding: 10px 20px; border-radius: 8px;
-    font-family: 'Orbitron', monospace; font-size: 14px;
+    font-family: 'Orbitron', monospace; font-size: 16px;
     z-index: 999; pointer-events: none;
     animation: popUp 1.6s ease forwards;
   }
@@ -368,7 +369,7 @@
 <!-- SCREEN 1: START -->
 <div class="screen active" id="startScreen">
   <div class="glitch-title">CODEQUEST</div>
-  <div class="subtitle">// GAMIFIED PYTHON LEARNING</div>
+  <div class="subtitle">// GAMIFIED PYTHON LEARNING APP</div>
   <div class="tagline">Learn · Play · Level Up · Repeat</div>
   <button class="start-btn" id="startBtn" onclick="startGame()">START CODING 🚀</button>
   <div class="loading-text" id="loadingText"></div>
